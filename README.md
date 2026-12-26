@@ -6,7 +6,7 @@
 
 岗位培训按操作规程练习。企业文化、合规安全、销售技巧、管理能力和产品知识课可用情境演练，按学员记录成绩、安排复训。
 
-[Website](https://training.lumoai.work/en) · [中文官网](https://training.lumoai.work/zh) · [Releases](https://github.com/0xfnzero/Lumo-Training/releases) · [Telegram](https://t.me/open_fnzero) · [Discord](https://discord.gg/jgQagg72ws)
+[Website](https://training.lumoai.work/en) · [中文官网](https://training.lumoai.work/zh) · [Releases](https://github.com/0xfnzero/Lumo-HR/releases) · [Telegram](https://t.me/open_fnzero) · [Discord](https://discord.gg/jgQagg72ws)
 
 </div>
 
@@ -18,6 +18,12 @@
 - **Results and certificates** — Record theory and practical results. After both pass, issue an internal certificate, check its ID, export a PNG or revoke it with a reason.
 
 ## Desktop downloads
+
+This workflow is included in Lumo HR. [**Lumo HR · v0.1.0-beta.2 · Mac Apple Silicon · 675 MB**](https://github.com/0xfnzero/Lumo-HR/releases/download/v0.1.0-beta.2/Lumo-HR-v0.1.0-beta.2-mac-arm64.zip)
+
+Preview build, ad-hoc signed and not notarized by Apple. macOS may block installation.
+
+SHA-256 · `ffcb5c2fd3153b22ba79238ca665f252ce380b95b07e1b617b35e76fdd25a96b`
 
 Check the [download section](https://training.lumoai.work/en#download) for available builds and platform support. Only use the named installer assets in an official release. GitHub’s automatic ZIP and TAR archives contain documentation only.
 
@@ -31,6 +37,10 @@ Open the app and authorize it in the system browser at [Lumo Account](https://au
 - **考核与结业证明** — 分别登记理论和实操成绩。两项通过后可签发内部结业证明，按编号查验、导出 PNG 或注明原因撤销。
 
 ## 下载与登录
+
+本功能已整合进 Lumo HR。[**Lumo HR · v0.1.0-beta.2 · Mac Apple Silicon · 675 MB**](https://github.com/0xfnzero/Lumo-HR/releases/download/v0.1.0-beta.2/Lumo-HR-v0.1.0-beta.2-mac-arm64.zip)
+
+下载后解压并拖入「应用程序」。测试包采用临时签名，未经 Apple 公证，macOS 可能阻止打开。
 
 请在[桌面下载区](https://training.lumoai.work/zh#download)查看可用版本与系统要求。安装时请选择发布页中明确标注平台的安装包。GitHub 自动生成的 ZIP 和 TAR 归档只包含说明文档。
 
